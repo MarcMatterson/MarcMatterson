@@ -51,7 +51,7 @@ text, tspan {white-space: pre;}
 <tspan x="487" y="70" fill="#81a1c1">- Profile</tspan> ——————————————————————————————————————————————————
 <tspan x="487" y="90" class="cc">. </tspan><tspan class="key">Job title</tspan>:<tspan class="cc"> ........................... </tspan><tspan class="value">Lead Data Scientist</tspan>
 <tspan x="487" y="110" class="cc">. </tspan><tspan class="key">Location</tspan>:<tspan class="cc"> ................................. </tspan><tspan class="value">Manchester, UK</tspan>
-<tspan x="487" y="130" class="cc">. </tspan><tspan class="key">Value generator</tspan>:<tspan class="cc"> ............................ </tspan><tspan class="value">&gt;£10,000,000</tspan>
+<tspan x="487" y="130" class="cc">. </tspan><tspan class="key">Value Generated</tspan>:<tspan class="cc"> ............................ </tspan><tspan class="value">&gt;£10,000,000</tspan>
 <tspan x="487" y="150" class="cc">. </tspan><tspan class="key">Experience</tspan>:<tspan class="cc"> ...................................... </tspan><tspan class="value">9 Years</tspan>
 <tspan x="487" y="170" class="cc">. </tspan><tspan class="key">Sectors</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">Telecoms, Logistics, eCommerce</tspan>
 <tspan x="487" y="190" class="cc">. </tspan><tspan class="key">Followers</tspan>:<tspan class="cc"> ........................................ </tspan><tspan class="value">~5,000</tspan>
