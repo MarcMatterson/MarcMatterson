@@ -1,3 +1,7 @@
+![Marc's GitHub info card](./assets/profile-card-dark.svg)
+
+*Generated using [generate-github-info-card](https://github.com/marccodess/generate-github-info-card)*
+
 ## Hello, I'm Marc 👋🏼
 \>> Currently working as a Lead Data Scientist<br />
 \>> Passion for developing data teams and products<br />
